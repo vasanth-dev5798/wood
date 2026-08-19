@@ -1,0 +1,11 @@
+package com.woodworks.wood.respository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.woodworks.wood.entity.Cot;
+
+@Repository
+public interface CotRepository extends JpaRepository<Cot, Integer> {
+    
+}

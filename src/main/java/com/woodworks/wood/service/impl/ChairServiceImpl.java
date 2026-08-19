@@ -1,4 +1,4 @@
-package com.woodworks.wood.service;
+package com.woodworks.wood.service.impl;
 
 import java.util.List;
 
@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 
 import com.woodworks.wood.entity.Chair;
 import com.woodworks.wood.respository.ChairRepository;
+import com.woodworks.wood.service.ChairService;
 
 @Service
 public class ChairServiceImpl implements ChairService {
